@@ -232,7 +232,7 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 "left": "/sounds-no-video/NARRATION/APPLE/2 APPLE.mp4",
                 "right": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4"
               },
-              "narrationToken": "APPLE",
+              "narrationCountMode": "auto",
               "operation": "add",
               "rightCount": 1
             }
@@ -271,7 +271,7 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 "left": "/sounds-no-video/NARRATION/FISH/4 FISH.mp4",
                 "right": "/sounds-no-video/NARRATION/FISH/3 FISH.mp4"
               },
-              "narrationToken": "FISH",
+              "narrationCountMode": "auto",
               "operation": "add",
               "rightCount": 3
             }
@@ -300,7 +300,6 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 "prompt": "/sounds-no-video/NARRATION/BANANA/1 BANANA.mp4"
               },
               "narrationCountMode": "auto",
-              "narrationToken": "BANANA",
               "pairs": [
                 {
                   "id": "p2p-1",
@@ -338,7 +337,6 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 "choice:p2p-4": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4"
               },
               "narrationCountMode": "auto",
-              "narrationToken": "BANANA",
               "pairs": [
                 {
                   "id": "p2p-1",
@@ -1774,7 +1772,8 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               "narrationClipByKey": {
                 "choice:choice-1": "/sounds-no-video/NARRATION/BANANA/1 BANANA.mp4",
                 "choice:choice-2": "/sounds-no-video/NARRATION/BANANA/1 BANANA.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/BANANA/1 BANANA.mp4"
+                "choice:choice-3": "/sounds-no-video/NARRATION/BANANA/1 BANANA.mp4",
+                "prompt": "https://res.cloudinary.com/dknpbbgu9/video/upload/v1777765480/sounds-no-video/NARRATION/_uploads/0424mp3-1777765480347-3937541f.mp3"
               },
               "narrationCountMode": "auto",
               "question": "Your friend has no snack. What should you do?"
@@ -1828,7 +1827,10 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
             "points": 100,
             "timeLimit": 30,
             "data": {
-              "instruction": "Match same helper symbol.",
+              "instruction": "Match same picture",
+              "narrationClipByKey": {
+                "prompt": "https://res.cloudinary.com/dknpbbgu9/video/upload/v1777765314/sounds-no-video/NARRATION/_uploads/1mp3-1777765314063-27f5563e.mp3"
+              },
               "narrationCountMode": "auto",
               "pairs": [
                 {
@@ -2173,88 +2175,6 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
             }
           }
         ]
-      },
-      {
-        "title": "Helper choice replay",
-        "description": "More short visual choices for everyday values.",
-        "puzzleType": "image-multichoice",
-        "difficulty": "EASY",
-        "gradeLevel": "K",
-        "totalTimeLimit": 90,
-        "puzzles": [
-          {
-            "type": "image-multichoice",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "choices": [
-                {
-                  "id": "choice-1",
-                  "isCorrect": true,
-                  "text": "Wait patiently for your turn"
-                },
-                {
-                  "id": "choice-2",
-                  "isCorrect": false,
-                  "text": "Push ahead"
-                },
-                {
-                  "id": "choice-3",
-                  "isCorrect": false,
-                  "text": "Grab first"
-                }
-              ],
-              "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/1d5f8294-7faf-457f-bbdb-00f52e588b58",
-              "label": "Helper scene",
-              "narrationClipByKey": {
-                "choice:choice-1": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4",
-                "choice:choice-2": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4",
-                "prompt": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4",
-                "visual": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4"
-              },
-              "narrationCountMode": "auto",
-              "narrationToken": "STAR",
-              "question": "There is a long line in the canteen. What should you do?"
-            }
-          },
-          {
-            "type": "image-multichoice",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "choices": [
-                {
-                  "id": "choice-1",
-                  "isCorrect": true,
-                  "text": "Clean it up"
-                },
-                {
-                  "id": "choice-2",
-                  "isCorrect": false,
-                  "text": "Leave it there"
-                },
-                {
-                  "id": "choice-3",
-                  "isCorrect": false,
-                  "text": "Hide it"
-                }
-              ],
-              "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/c3c1227b-1c74-4ff6-9006-a3c6eb30a686",
-              "label": "Helper scene",
-              "narrationClipByKey": {
-                "choice:choice-1": "/sounds-no-video/NARRATION/STRAWBERRY/1 STRAWBERRY.mp4",
-                "choice:choice-2": "/sounds-no-video/NARRATION/STRAWBERRY/1 STRAWBERRY.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/STRAWBERRY/1 STRAWBERRY.mp4",
-                "prompt": "/sounds-no-video/NARRATION/STRAWBERRY/1 STRAWBERRY.mp4",
-                "visual": "/sounds-no-video/NARRATION/STRAWBERRY/1 STRAWBERRY.mp4"
-              },
-              "narrationCountMode": "auto",
-              "narrationToken": "STRAWBERRY",
-              "question": "You accidentally spilled something in the room. What should you do?"
-            }
-          }
-        ]
       }
     ]
   },
@@ -2351,11 +2271,6 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
             "timeLimit": 30,
             "data": {
               "instruction": "Put the right word to the right picture.",
-              "narrationClipByKey": {
-                "choice:w2p-1": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4",
-                "choice:w2p-2": "/sounds-no-video/NARRATION/BANANA/1 BANANA.mp4",
-                "prompt": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4"
-              },
               "narrationCountMode": "auto",
               "pairs": [
                 {
@@ -2377,13 +2292,7 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
             "timeLimit": 30,
             "data": {
               "instruction": "Put the right word to the right picture.",
-              "narrationClipByKey": {
-                "choice:w2p-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "choice:w2p-2": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
-              },
               "narrationCountMode": "auto",
-              "narrationToken": "DOG",
               "pairs": [
                 {
                   "id": "w2p-1",
@@ -5803,20 +5712,20 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-1",
                   "isCorrect": true,
-                  "text": "Invite their idea"
+                  "text": "Invite  to join the group"
                 },
                 {
                   "id": "choice-2",
                   "isCorrect": false,
-                  "text": "Ignore them"
+                  "text": "Ignore and keep playing"
                 },
                 {
                   "id": "choice-3",
                   "isCorrect": false,
-                  "text": "Rush past them"
+                  "text": "Tell to find another group"
                 }
               ],
-              "imageUrl": "🐶",
+              "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/713da685-ef0d-4086-a80c-302f7e3e0f69",
               "label": "Values replay",
               "narrationClipByKey": {
                 "choice:choice-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
@@ -5827,7 +5736,7 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               },
               "narrationCountMode": "auto",
               "narrationToken": "DOG",
-              "question": "A Grade 1 teammate feels left out. What helps?"
+              "question": "Your teammate feels left out. What should you do?"
             }
           },
           {
@@ -5839,31 +5748,31 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-1",
                   "isCorrect": true,
-                  "text": "Finish your part"
+                  "text": "Calm down"
                 },
                 {
                   "id": "choice-2",
                   "isCorrect": false,
-                  "text": "Pretend it is done"
+                  "text": "Run and shout"
                 },
                 {
                   "id": "choice-3",
                   "isCorrect": false,
-                  "text": "Blame someone"
+                  "text": "Throw your things"
                 }
               ],
-              "imageUrl": "🍎",
+              "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/60768a1a-7b83-4aae-8907-9e07747fe4d9",
               "label": "Values replay",
               "narrationClipByKey": {
-                "choice:choice-1": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "choice:choice-2": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "prompt": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "visual": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4"
+                "choice:choice-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
+                "choice:choice-2": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
+                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
+                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
+                "visual": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
               },
               "narrationCountMode": "auto",
-              "narrationToken": "APPLE",
-              "question": "A Grade 1 shared job is unfinished. What helps?"
+              "narrationToken": "DOG",
+              "question": "You feel mad. what should you do?"
             }
           }
         ]
@@ -9621,17 +9530,17 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-1",
                   "isCorrect": false,
-                  "text": " Eat all the snacks and do not share"
+                  "text": "Do not share"
                 },
                 {
                   "id": "choice-2",
                   "isCorrect": false,
-                  "text": "Hide the snack tray from the other group"
+                  "text": "Hide the snack "
                 },
                 {
                   "id": "choice-3",
                   "isCorrect": true,
-                  "text": "Share the snack tray with the other group"
+                  "text": "Share the snack"
                 }
               ],
               "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/c983e691-eab6-4fd3-af7c-0a2ad151300d",
@@ -9639,12 +9548,9 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               "narrationClipByKey": {
                 "choice:choice-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
                 "choice:choice-2": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "visual": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
+                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
               },
               "narrationCountMode": "auto",
-              "narrationToken": "DOG",
               "question": "Your team has one snack tray. The other group has no snack. What should your team do?"
             }
           },
@@ -9657,17 +9563,17 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-1",
                   "isCorrect": true,
-                  "text": "Look at your classmate and listen quietly"
+                  "text": " Listen quietly"
                 },
                 {
                   "id": "choice-2",
                   "isCorrect": false,
-                  "text": "Talk to your friend while your classmate is speaking"
+                  "text": "Do not listen"
                 },
                 {
                   "id": "choice-3",
                   "isCorrect": false,
-                  "text": " Play with your things while your classmate is talking"
+                  "text": " Play with your  things"
                 }
               ],
               "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/c0c94dc5-a725-46c7-a899-7e229bc2ba65",
@@ -9700,14 +9606,7 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
             "timeLimit": 30,
             "data": {
               "instruction": "Match the word to the picture.",
-              "narrationClipByKey": {
-                "choice:w2p-1": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4",
-                "choice:w2p-2": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "choice:w2p-3": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "prompt": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4"
-              },
               "narrationCountMode": "auto",
-              "narrationToken": "STAR",
               "pairs": [
                 {
                   "id": "w2p-1",
@@ -9733,14 +9632,7 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
             "timeLimit": 30,
             "data": {
               "instruction": "Match the word to the picture.",
-              "narrationClipByKey": {
-                "choice:w2p-1": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4",
-                "choice:w2p-2": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "choice:w2p-3": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "prompt": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4"
-              },
               "narrationCountMode": "auto",
-              "narrationToken": "STAR",
               "pairs": [
                 {
                   "id": "w2p-1",
@@ -13078,7 +12970,7 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-1",
                   "isCorrect": true,
-                  "text": " Help them clean it up and tell the teacher "
+                  "text": " Help them clean it up "
                 },
                 {
                   "id": "choice-2",
@@ -13088,7 +12980,7 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-3",
                   "isCorrect": false,
-                  "text": " Blame them in front of everyone"
+                  "text": " Blame them "
                 }
               ],
               "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/17340670-f621-46c8-b87d-b49388849c50",
@@ -13096,12 +12988,9 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               "narrationClipByKey": {
                 "choice:choice-1": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
                 "choice:choice-2": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "prompt": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "visual": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4"
+                "choice:choice-3": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4"
               },
               "narrationCountMode": "auto",
-              "narrationToken": "CAT",
               "question": "Your classmate accidentally broke a glass. What should you do?"
             }
           },
@@ -13114,17 +13003,17 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-1",
                   "isCorrect": true,
-                  "text": "Take a deep breath and calm down"
+                  "text": "Calm down"
                 },
                 {
                   "id": "choice-2",
                   "isCorrect": false,
-                  "text": "Hit your friend because you are angry"
+                  "text": "Hit your friend"
                 },
                 {
                   "id": "choice-3",
                   "isCorrect": false,
-                  "text": "Scream and throw your things"
+                  "text": "Scream "
                 }
               ],
               "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/60768a1a-7b83-4aae-8907-9e07747fe4d9",
@@ -13132,85 +13021,10 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               "narrationClipByKey": {
                 "choice:choice-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
                 "choice:choice-2": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "visual": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
+                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
               },
               "narrationCountMode": "auto",
-              "narrationToken": "DOG",
               "question": "You feel mad. what should you do?"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Grade 3 Smart Kindness links",
-        "description": "Reinforce team roles and responsibility with words or picture clues.",
-        "puzzleType": "word-pair-matching",
-        "difficulty": "MEDIUM",
-        "gradeLevel": "3",
-        "totalTimeLimit": 95,
-        "puzzles": [
-          {
-            "type": "word-pair-matching",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "instruction": "Match each idea and meaning.",
-              "narrationClipByKey": {
-                "prompt": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4"
-              },
-              "narrationCountMode": "fixed",
-              "narrationFixedCount": 1,
-              "narrationToken": "APPLE",
-              "pairs": [
-                {
-                  "id": "pair-1",
-                  "left": "share snack",
-                  "right": "meet a need"
-                },
-                {
-                  "id": "pair-2",
-                  "left": "help friend",
-                  "right": "make work easier"
-                },
-                {
-                  "id": "pair-3",
-                  "left": "kind words",
-                  "right": "help someone feel safe"
-                }
-              ]
-            }
-          },
-          {
-            "type": "word-pair-matching",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "instruction": "Match each value and effect.",
-              "narrationClipByKey": {
-                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
-              },
-              "narrationCountMode": "fixed",
-              "narrationFixedCount": 1,
-              "narrationToken": "DOG",
-              "pairs": [
-                {
-                  "id": "pair-1",
-                  "left": "kind words",
-                  "right": "help someone feel safe"
-                },
-                {
-                  "id": "pair-2",
-                  "left": "help friend",
-                  "right": "make work easier"
-                },
-                {
-                  "id": "pair-3",
-                  "left": "share snack",
-                  "right": "meet a need"
-                }
-              ]
             }
           }
         ]
@@ -13232,20 +13046,20 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-1",
                   "isCorrect": true,
-                  "text": "Invite their idea"
+                  "text": "Invite them"
                 },
                 {
                   "id": "choice-2",
                   "isCorrect": false,
-                  "text": "Ignore them"
+                  "text": "Laugh at  them"
                 },
                 {
                   "id": "choice-3",
                   "isCorrect": false,
-                  "text": "Rush past them"
+                  "text": "Ignore them"
                 }
               ],
-              "imageUrl": "🐶",
+              "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/713da685-ef0d-4086-a80c-302f7e3e0f69",
               "label": "Values replay",
               "narrationClipByKey": {
                 "choice:choice-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
@@ -13256,7 +13070,7 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               },
               "narrationCountMode": "auto",
               "narrationToken": "DOG",
-              "question": "A Grade 3 teammate feels left out. What helps?"
+              "question": "Your teammate feels left out. What should you do?"
             }
           },
           {
@@ -13268,31 +13082,31 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-1",
                   "isCorrect": true,
-                  "text": "Finish your part"
+                  "text": "Invite them"
                 },
                 {
                   "id": "choice-2",
                   "isCorrect": false,
-                  "text": "Pretend it is done"
+                  "text": "Laugh at  them"
                 },
                 {
                   "id": "choice-3",
                   "isCorrect": false,
-                  "text": "Blame someone"
+                  "text": "Ignore them"
                 }
               ],
-              "imageUrl": "🍎",
+              "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/713da685-ef0d-4086-a80c-302f7e3e0f69",
               "label": "Values replay",
               "narrationClipByKey": {
-                "choice:choice-1": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "choice:choice-2": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "prompt": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "visual": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4"
+                "choice:choice-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
+                "choice:choice-2": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
+                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
+                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
+                "visual": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
               },
               "narrationCountMode": "auto",
-              "narrationToken": "APPLE",
-              "question": "A Grade 3 shared job is unfinished. What helps?"
+              "narrationToken": "DOG",
+              "question": "Your teammate feels left out. What should you do?"
             }
           }
         ]
@@ -13395,17 +13209,17 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-1",
                   "isCorrect": false,
-                  "text": "Shout at your teammate because you disagree"
+                  "text": "Shout "
                 },
                 {
                   "id": "choice-2",
                   "isCorrect": true,
-                  "text": "Listen to your teammate and talk calmly"
+                  "text": "Talk calmly"
                 },
                 {
                   "id": "choice-3",
                   "isCorrect": false,
-                  "text": "Ignore your teammate and refuse to talk"
+                  "text": "Ignore them"
                 }
               ],
               "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/341e621b-9fa3-4705-a9e3-246185b5587c",
@@ -13413,12 +13227,9 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               "narrationClipByKey": {
                 "choice:choice-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
                 "choice:choice-2": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "visual": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
+                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
               },
               "narrationCountMode": "auto",
-              "narrationToken": "DOG",
               "question": "You disagree with a teammate. What should you do?"
             }
           },
@@ -13431,17 +13242,17 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-1",
                   "isCorrect": false,
-                  "text": "Stand up and walk around the room"
+                  "text": "Walk around the room"
                 },
                 {
                   "id": "choice-2",
                   "isCorrect": false,
-                  "text": "Talk to your friend while your classmate is speaking"
+                  "text": "Talk to others "
                 },
                 {
                   "id": "choice-3",
                   "isCorrect": true,
-                  "text": "Look at your classmate and listen quietly"
+                  "text": "Listen quietly"
                 }
               ],
               "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/55ac7863-5ea3-4ba0-92b6-0d99fb1f0e91",
@@ -13449,12 +13260,9 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               "narrationClipByKey": {
                 "choice:choice-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
                 "choice:choice-2": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "visual": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
+                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
               },
               "narrationCountMode": "auto",
-              "narrationToken": "DOG",
               "question": "Your classmate is speaking. What should you do?"
             }
           }
@@ -13474,29 +13282,22 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
             "timeLimit": 30,
             "data": {
               "instruction": "Match each values habit.",
-              "narrationClipByKey": {
-                "choice:w2p-1": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4",
-                "choice:w2p-2": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "choice:w2p-3": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "prompt": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4"
-              },
               "narrationCountMode": "auto",
-              "narrationToken": "STAR",
               "pairs": [
                 {
                   "id": "w2p-1",
-                  "imageUrl": "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/72x72/2b50.png",
-                  "word": "wait turn"
+                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/1d5f8294-7faf-457f-bbdb-00f52e588b58",
+                  "word": "Wait for your turn"
                 },
                 {
                   "id": "w2p-2",
-                  "imageUrl": "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/72x72/1f431.png",
-                  "word": "kind words"
+                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/812866a5-bff8-4b1f-be91-1b28d52201b1",
+                  "word": "Put the toys back"
                 },
                 {
                   "id": "w2p-3",
-                  "imageUrl": "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/72x72/1f34e.png",
-                  "word": "put it back"
+                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/ea75d4d3-7d2e-4db5-83ee-30401a7f3987",
+                  "word": "Share your book"
                 }
               ]
             }
@@ -13506,102 +13307,23 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
             "points": 100,
             "timeLimit": 30,
             "data": {
-              "instruction": "Match each leadership or responsibility clue.",
-              "narrationClipByKey": {
-                "choice:w2p-1": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "choice:w2p-2": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "choice:w2p-3": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4",
-                "prompt": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4"
-              },
+              "instruction": "Match each values habit.",
               "narrationCountMode": "auto",
-              "narrationToken": "APPLE",
               "pairs": [
                 {
                   "id": "w2p-1",
-                  "imageUrl": "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/72x72/1f34e.png",
-                  "word": "put it back"
+                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/1d5f8294-7faf-457f-bbdb-00f52e588b58",
+                  "word": "Wait for your turn"
                 },
                 {
                   "id": "w2p-2",
-                  "imageUrl": "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/72x72/1f431.png",
-                  "word": "kind words"
+                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/812866a5-bff8-4b1f-be91-1b28d52201b1",
+                  "word": "Put the toys back"
                 },
                 {
                   "id": "w2p-3",
-                  "imageUrl": "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/72x72/2b50.png",
-                  "word": "wait turn"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "title": "Community Respect in Action Grade 3 reflection replay",
-        "description": "An extra Grade 3 values round for explanation and transfer.",
-        "puzzleType": "word-pair-matching",
-        "difficulty": "MEDIUM",
-        "gradeLevel": "3",
-        "totalTimeLimit": 100,
-        "puzzles": [
-          {
-            "type": "word-pair-matching",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "instruction": "Match each Grade 3 choice with its effect.",
-              "narrationClipByKey": {
-                "prompt": "/sounds-no-video/NARRATION/BANANA/1 BANANA.mp4"
-              },
-              "narrationCountMode": "fixed",
-              "narrationFixedCount": 1,
-              "narrationToken": "BANANA",
-              "pairs": [
-                {
-                  "id": "pair-1",
-                  "left": "listen first",
-                  "right": "shows respect"
-                },
-                {
-                  "id": "pair-2",
-                  "left": "share fairly",
-                  "right": "keeps trust"
-                },
-                {
-                  "id": "pair-3",
-                  "left": "finish job",
-                  "right": "helps team"
-                }
-              ]
-            }
-          },
-          {
-            "type": "word-pair-matching",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "instruction": "Match each Grade 3 habit with its reason.",
-              "narrationClipByKey": {
-                "prompt": "/sounds-no-video/NARRATION/STRAWBERRY/1 STRAWBERRY.mp4"
-              },
-              "narrationCountMode": "fixed",
-              "narrationFixedCount": 1,
-              "narrationToken": "STRAWBERRY",
-              "pairs": [
-                {
-                  "id": "pair-1",
-                  "left": "calm words",
-                  "right": "keeps problem small"
-                },
-                {
-                  "id": "pair-2",
-                  "left": "ask for ideas",
-                  "right": "includes others"
-                },
-                {
-                  "id": "pair-3",
-                  "left": "tell truth",
-                  "right": "builds trust"
+                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/20fd1c3f-1bde-4b4f-840e-d48923e7253c",
+                  "word": "Share your crayon"
                 }
               ]
             }
@@ -16942,12 +16664,9 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               "narrationClipByKey": {
                 "choice:choice-1": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
                 "choice:choice-2": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "prompt": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "visual": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4"
+                "choice:choice-3": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4"
               },
               "narrationCountMode": "auto",
-              "narrationToken": "CAT",
               "question": "A classmate forgot their crayon. What should you do?"
             }
           },
@@ -16978,85 +16697,10 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               "narrationClipByKey": {
                 "choice:choice-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
                 "choice:choice-2": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "visual": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
+                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
               },
               "narrationCountMode": "auto",
-              "narrationToken": "DOG",
               "question": "It is your turn to water the plants. What should you do?"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Grade 4 Smart Kindness links",
-        "description": "Reinforce calm leadership and inclusion with words or picture clues.",
-        "puzzleType": "word-pair-matching",
-        "difficulty": "MEDIUM",
-        "gradeLevel": "4",
-        "totalTimeLimit": 95,
-        "puzzles": [
-          {
-            "type": "word-pair-matching",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "instruction": "Match each idea and meaning.",
-              "narrationClipByKey": {
-                "prompt": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4"
-              },
-              "narrationCountMode": "fixed",
-              "narrationFixedCount": 1,
-              "narrationToken": "APPLE",
-              "pairs": [
-                {
-                  "id": "pair-1",
-                  "left": "share snack",
-                  "right": "meet a need"
-                },
-                {
-                  "id": "pair-2",
-                  "left": "help friend",
-                  "right": "make work easier"
-                },
-                {
-                  "id": "pair-3",
-                  "left": "kind words",
-                  "right": "help someone feel safe"
-                }
-              ]
-            }
-          },
-          {
-            "type": "word-pair-matching",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "instruction": "Match each value and effect.",
-              "narrationClipByKey": {
-                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
-              },
-              "narrationCountMode": "fixed",
-              "narrationFixedCount": 1,
-              "narrationToken": "DOG",
-              "pairs": [
-                {
-                  "id": "pair-1",
-                  "left": "kind words",
-                  "right": "help someone feel safe"
-                },
-                {
-                  "id": "pair-2",
-                  "left": "help friend",
-                  "right": "make work easier"
-                },
-                {
-                  "id": "pair-3",
-                  "left": "share snack",
-                  "right": "meet a need"
-                }
-              ]
             }
           }
         ]
@@ -17077,8 +16721,8 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               "choices": [
                 {
                   "id": "choice-1",
-                  "isCorrect": true,
-                  "text": "Invite their idea"
+                  "isCorrect": false,
+                  "text": "Do other things"
                 },
                 {
                   "id": "choice-2",
@@ -17087,22 +16731,19 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 },
                 {
                   "id": "choice-3",
-                  "isCorrect": false,
-                  "text": "Rush past them"
+                  "isCorrect": true,
+                  "text": "Invite  them"
                 }
               ],
-              "imageUrl": "🐶",
+              "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/713da685-ef0d-4086-a80c-302f7e3e0f69",
               "label": "Values replay",
               "narrationClipByKey": {
                 "choice:choice-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
                 "choice:choice-2": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "visual": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
+                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
               },
               "narrationCountMode": "auto",
-              "narrationToken": "DOG",
-              "question": "A Grade 4 teammate feels left out. What helps?"
+              "question": "A teammate feels left out. What should you do?"
             }
           },
           {
@@ -17113,32 +16754,29 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               "choices": [
                 {
                   "id": "choice-1",
-                  "isCorrect": true,
-                  "text": "Finish your part"
+                  "isCorrect": false,
+                  "text": "Do other things"
                 },
                 {
                   "id": "choice-2",
                   "isCorrect": false,
-                  "text": "Pretend it is done"
+                  "text": "Ignore them"
                 },
                 {
                   "id": "choice-3",
-                  "isCorrect": false,
-                  "text": "Blame someone"
+                  "isCorrect": true,
+                  "text": "Invite  them"
                 }
               ],
-              "imageUrl": "🍎",
+              "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/713da685-ef0d-4086-a80c-302f7e3e0f69",
               "label": "Values replay",
               "narrationClipByKey": {
-                "choice:choice-1": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "choice:choice-2": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "prompt": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "visual": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4"
+                "choice:choice-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
+                "choice:choice-2": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
+                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
               },
               "narrationCountMode": "auto",
-              "narrationToken": "APPLE",
-              "question": "A Grade 4 shared job is unfinished. What helps?"
+              "question": "A teammate feels left out. What should you do?"
             }
           }
         ]
@@ -17241,20 +16879,20 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-1",
                   "isCorrect": true,
-                  "text": "Use calm words and listen"
+                  "text": "Explain and Talk calmly"
                 },
                 {
                   "id": "choice-2",
                   "isCorrect": false,
-                  "text": "Talk over them"
+                  "text": "Shout and disagree"
                 },
                 {
                   "id": "choice-3",
                   "isCorrect": false,
-                  "text": "Wait for someone else"
+                  "text": "Walk away "
                 }
               ],
-              "imageUrl": "🐶",
+              "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/341e621b-9fa3-4705-a9e3-246185b5587c",
               "label": "Values scene",
               "narrationClipByKey": {
                 "choice:choice-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
@@ -17265,7 +16903,7 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               },
               "narrationCountMode": "auto",
               "narrationToken": "DOG",
-              "question": "Grade 4 team: You disagree with a teammate. What is respectful?"
+              "question": "You disagree with a teammate. What should you do?"
             }
           },
           {
@@ -17277,7 +16915,7 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-1",
                   "isCorrect": true,
-                  "text": "Listen before answering"
+                  "text": "Listen quietly"
                 },
                 {
                   "id": "choice-2",
@@ -17287,10 +16925,10 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-3",
                   "isCorrect": false,
-                  "text": "Rush the choice"
+                  "text": "Play with your things "
                 }
               ],
-              "imageUrl": "🐶",
+              "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/c0c94dc5-a725-46c7-a899-7e229bc2ba65",
               "label": "Values scene",
               "narrationClipByKey": {
                 "choice:choice-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
@@ -17301,7 +16939,7 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               },
               "narrationCountMode": "auto",
               "narrationToken": "DOG",
-              "question": "Grade 4 team: A classmate is speaking. What should you do first?"
+              "question": "Your classmate is speaking. What should you do?"
             }
           }
         ]
@@ -17320,29 +16958,22 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
             "timeLimit": 30,
             "data": {
               "instruction": "Match each values habit.",
-              "narrationClipByKey": {
-                "choice:w2p-1": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4",
-                "choice:w2p-2": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "choice:w2p-3": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "prompt": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4"
-              },
               "narrationCountMode": "auto",
-              "narrationToken": "STAR",
               "pairs": [
                 {
                   "id": "w2p-1",
-                  "imageUrl": "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/72x72/2b50.png",
-                  "word": "wait turn"
+                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/1d5f8294-7faf-457f-bbdb-00f52e588b58",
+                  "word": "Wait for your turn"
                 },
                 {
                   "id": "w2p-2",
-                  "imageUrl": "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/72x72/1f431.png",
-                  "word": "kind words"
+                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/57a724f4-e5fc-4681-ac7f-f7c9e60216bb",
+                  "word": "Comfort your friend"
                 },
                 {
                   "id": "w2p-3",
-                  "imageUrl": "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/72x72/1f34e.png",
-                  "word": "put it back"
+                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/812866a5-bff8-4b1f-be91-1b28d52201b1",
+                  "word": "Put it back"
                 }
               ]
             }
@@ -17353,101 +16984,48 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
             "timeLimit": 30,
             "data": {
               "instruction": "Match each leadership or responsibility clue.",
-              "narrationClipByKey": {
-                "choice:w2p-1": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "choice:w2p-2": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "choice:w2p-3": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4",
-                "prompt": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4"
-              },
               "narrationCountMode": "auto",
-              "narrationToken": "APPLE",
               "pairs": [
                 {
                   "id": "w2p-1",
-                  "imageUrl": "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/72x72/1f34e.png",
-                  "word": "put it back"
+                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/812866a5-bff8-4b1f-be91-1b28d52201b1",
+                  "word": "Put it back"
                 },
                 {
                   "id": "w2p-2",
-                  "imageUrl": "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/72x72/1f431.png",
-                  "word": "kind words"
+                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/4ea1dc81-df1b-473f-995c-ce356570a0c4",
+                  "word": "Share your snack"
                 },
                 {
                   "id": "w2p-3",
-                  "imageUrl": "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/72x72/2b50.png",
-                  "word": "wait turn"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "title": "Leadership Respect in Action Grade 4 reflection replay",
-        "description": "An extra Grade 4 values round for explanation and transfer.",
-        "puzzleType": "word-pair-matching",
-        "difficulty": "MEDIUM",
-        "gradeLevel": "4",
-        "totalTimeLimit": 100,
-        "puzzles": [
-          {
-            "type": "word-pair-matching",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "instruction": "Match each Grade 4 choice with its effect.",
-              "narrationClipByKey": {
-                "prompt": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4"
-              },
-              "narrationCountMode": "fixed",
-              "narrationFixedCount": 1,
-              "narrationToken": "CAT",
-              "pairs": [
-                {
-                  "id": "pair-1",
-                  "left": "listen first",
-                  "right": "shows respect"
-                },
-                {
-                  "id": "pair-2",
-                  "left": "share fairly",
-                  "right": "keeps trust"
-                },
-                {
-                  "id": "pair-3",
-                  "left": "finish job",
-                  "right": "helps team"
+                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/1d5f8294-7faf-457f-bbdb-00f52e588b58",
+                  "word": "Wait for your turn"
                 }
               ]
             }
           },
           {
-            "type": "word-pair-matching",
+            "type": "word-to-picture-matching",
             "points": 100,
             "timeLimit": 30,
             "data": {
-              "instruction": "Match each Grade 4 habit with its reason.",
-              "narrationClipByKey": {
-                "prompt": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4"
-              },
-              "narrationCountMode": "fixed",
-              "narrationFixedCount": 1,
-              "narrationToken": "APPLE",
+              "instruction": "Match each values habit.",
+              "narrationCountMode": "auto",
               "pairs": [
                 {
-                  "id": "pair-1",
-                  "left": "calm words",
-                  "right": "keeps problem small"
+                  "id": "w2p-1",
+                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/1d5f8294-7faf-457f-bbdb-00f52e588b58",
+                  "word": "Wait for your turn"
                 },
                 {
-                  "id": "pair-2",
-                  "left": "ask for ideas",
-                  "right": "includes others"
+                  "id": "w2p-2",
+                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/57a724f4-e5fc-4681-ac7f-f7c9e60216bb",
+                  "word": "Comfort your friend"
                 },
                 {
-                  "id": "pair-3",
-                  "left": "tell truth",
-                  "right": "builds trust"
+                  "id": "w2p-3",
+                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/812866a5-bff8-4b1f-be91-1b28d52201b1",
+                  "word": "Put it back"
                 }
               ]
             }
@@ -20816,7 +20394,7 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-3",
                   "isCorrect": true,
-                  "text": " Comfort them and ask if they are okay"
+                  "text": " Comfort them "
                 }
               ],
               "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/57a724f4-e5fc-4681-ac7f-f7c9e60216bb",
@@ -20831,78 +20409,6 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               "narrationCountMode": "auto",
               "narrationToken": "DOG",
               "question": "Your classmate is crying. What should you do?"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Grade 5 Smart Kindness links",
-        "description": "Reinforce honesty and dependable follow-through with words or picture clues.",
-        "puzzleType": "word-pair-matching",
-        "difficulty": "MEDIUM",
-        "gradeLevel": "5",
-        "totalTimeLimit": 95,
-        "puzzles": [
-          {
-            "type": "word-pair-matching",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "instruction": "Match each idea and meaning.",
-              "narrationClipByKey": {
-                "prompt": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4"
-              },
-              "narrationCountMode": "fixed",
-              "narrationFixedCount": 1,
-              "narrationToken": "APPLE",
-              "pairs": [
-                {
-                  "id": "pair-1",
-                  "left": "share snack",
-                  "right": "meet a need"
-                },
-                {
-                  "id": "pair-2",
-                  "left": "help friend",
-                  "right": "make work easier"
-                },
-                {
-                  "id": "pair-3",
-                  "left": "kind words",
-                  "right": "help someone feel safe"
-                }
-              ]
-            }
-          },
-          {
-            "type": "word-pair-matching",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "instruction": "Match each value and effect.",
-              "narrationClipByKey": {
-                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
-              },
-              "narrationCountMode": "fixed",
-              "narrationFixedCount": 1,
-              "narrationToken": "DOG",
-              "pairs": [
-                {
-                  "id": "pair-1",
-                  "left": "kind words",
-                  "right": "help someone feel safe"
-                },
-                {
-                  "id": "pair-2",
-                  "left": "help friend",
-                  "right": "make work easier"
-                },
-                {
-                  "id": "pair-3",
-                  "left": "share snack",
-                  "right": "meet a need"
-                }
-              ]
             }
           }
         ]
@@ -21015,7 +20521,7 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-3",
                   "isCorrect": true,
-                  "text": "Calmly share your opinion and listen to theirs"
+                  "text": "Calmly share your opinion "
                 }
               ],
               "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/b8a8934d-f743-4d19-b1aa-f5a931ca318a",
@@ -21023,12 +20529,9 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               "narrationClipByKey": {
                 "choice:choice-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
                 "choice:choice-2": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "visual": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
+                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
               },
               "narrationCountMode": "auto",
-              "narrationToken": "DOG",
               "question": "Calmly share your opinion and listen to theirs"
             }
           },
@@ -21041,7 +20544,7 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-1",
                   "isCorrect": true,
-                  "text": "Listen quietly and pay attention"
+                  "text": "Pay attention"
                 },
                 {
                   "id": "choice-2",
@@ -21051,7 +20554,7 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-3",
                   "isCorrect": false,
-                  "text": "Rush the choice"
+                  "text": "Walk around"
                 }
               ],
               "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/341e621b-9fa3-4705-a9e3-246185b5587c",
@@ -21059,12 +20562,9 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               "narrationClipByKey": {
                 "choice:choice-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
                 "choice:choice-2": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "visual": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
+                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
               },
               "narrationCountMode": "auto",
-              "narrationToken": "DOG",
               "question": "A classmate is speaking. What should you do first?"
             }
           }
@@ -21084,23 +20584,17 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
             "timeLimit": 30,
             "data": {
               "instruction": "Match each values habit.",
-              "narrationClipByKey": {
-                "choice:w2p-1": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4",
-                "choice:w2p-2": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "prompt": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4"
-              },
               "narrationCountMode": "auto",
-              "narrationToken": "STAR",
               "pairs": [
                 {
                   "id": "w2p-1",
                   "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/c0c94dc5-a725-46c7-a899-7e229bc2ba65",
-                  "word": "Listen quietly and pay attention "
+                  "word": "Listen quietly"
                 },
                 {
                   "id": "w2p-2",
                   "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/57a724f4-e5fc-4681-ac7f-f7c9e60216bb",
-                  "word": "Comfort them and ask if they are okay"
+                  "word": "Comfort them "
                 }
               ]
             }
@@ -21111,95 +20605,17 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
             "timeLimit": 30,
             "data": {
               "instruction": "Match each values habit.",
-              "narrationClipByKey": {
-                "choice:w2p-1": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4",
-                "choice:w2p-2": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "prompt": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4"
-              },
               "narrationCountMode": "auto",
-              "narrationToken": "STAR",
               "pairs": [
                 {
                   "id": "w2p-1",
-                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/57a724f4-e5fc-4681-ac7f-f7c9e60216bb",
-                  "word": "Comfort them and ask if they are okay"
+                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/c0c94dc5-a725-46c7-a899-7e229bc2ba65",
+                  "word": "Listen quietly"
                 },
                 {
                   "id": "w2p-2",
-                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/c0c94dc5-a725-46c7-a899-7e229bc2ba65",
-                  "word": "Listen quietly and pay attention "
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "title": "Integrity Respect in Action Grade 5 reflection replay",
-        "description": "An extra Grade 5 values round for explanation and transfer.",
-        "puzzleType": "word-pair-matching",
-        "difficulty": "MEDIUM",
-        "gradeLevel": "5",
-        "totalTimeLimit": 100,
-        "puzzles": [
-          {
-            "type": "word-pair-matching",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "instruction": "Match each Grade 5 choice with its effect.",
-              "narrationClipByKey": {
-                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
-              },
-              "narrationCountMode": "fixed",
-              "narrationFixedCount": 1,
-              "narrationToken": "DOG",
-              "pairs": [
-                {
-                  "id": "pair-1",
-                  "left": "listen first",
-                  "right": "shows respect"
-                },
-                {
-                  "id": "pair-2",
-                  "left": "share fairly",
-                  "right": "keeps trust"
-                },
-                {
-                  "id": "pair-3",
-                  "left": "finish job",
-                  "right": "helps team"
-                }
-              ]
-            }
-          },
-          {
-            "type": "word-pair-matching",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "instruction": "Match each Grade 5 habit with its reason.",
-              "narrationClipByKey": {
-                "prompt": "/sounds-no-video/NARRATION/BANANA/1 BANANA.mp4"
-              },
-              "narrationCountMode": "fixed",
-              "narrationFixedCount": 1,
-              "narrationToken": "BANANA",
-              "pairs": [
-                {
-                  "id": "pair-1",
-                  "left": "calm words",
-                  "right": "keeps problem small"
-                },
-                {
-                  "id": "pair-2",
-                  "left": "ask for ideas",
-                  "right": "includes others"
-                },
-                {
-                  "id": "pair-3",
-                  "left": "tell truth",
-                  "right": "builds trust"
+                  "imageUrl": "https://youthful-puma-839.convex.cloud/api/storage/57a724f4-e5fc-4681-ac7f-f7c9e60216bb",
+                  "word": "Comfort them "
                 }
               ]
             }
@@ -24540,12 +23956,9 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               "narrationClipByKey": {
                 "choice:choice-1": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
                 "choice:choice-2": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "prompt": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "visual": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4"
+                "choice:choice-3": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4"
               },
               "narrationCountMode": "auto",
-              "narrationToken": "CAT",
               "question": "An old lady is having difficulty walking. What should you do?"
             }
           },
@@ -24558,12 +23971,12 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
                 {
                   "id": "choice-1",
                   "isCorrect": false,
-                  "text": "Shout and throw things"
+                  "text": "Throw things"
                 },
                 {
                   "id": "choice-2",
                   "isCorrect": true,
-                  "text": "Take a deep breath and calm down"
+                  "text": "Calm down"
                 },
                 {
                   "id": "choice-3",
@@ -24576,85 +23989,10 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
               "narrationClipByKey": {
                 "choice:choice-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
                 "choice:choice-2": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "visual": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
+                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
               },
               "narrationCountMode": "auto",
-              "narrationToken": "DOG",
               "question": "You feel mad. What should you do?"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Grade 6 Smart Kindness links",
-        "description": "Reinforce mature judgment and mentoring with words or picture clues.",
-        "puzzleType": "word-pair-matching",
-        "difficulty": "MEDIUM",
-        "gradeLevel": "6",
-        "totalTimeLimit": 95,
-        "puzzles": [
-          {
-            "type": "word-pair-matching",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "instruction": "Match each idea and meaning.",
-              "narrationClipByKey": {
-                "prompt": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4"
-              },
-              "narrationCountMode": "fixed",
-              "narrationFixedCount": 1,
-              "narrationToken": "APPLE",
-              "pairs": [
-                {
-                  "id": "pair-1",
-                  "left": "share snack",
-                  "right": "meet a need"
-                },
-                {
-                  "id": "pair-2",
-                  "left": "help friend",
-                  "right": "make work easier"
-                },
-                {
-                  "id": "pair-3",
-                  "left": "kind words",
-                  "right": "help someone feel safe"
-                }
-              ]
-            }
-          },
-          {
-            "type": "word-pair-matching",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "instruction": "Match each value and effect.",
-              "narrationClipByKey": {
-                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
-              },
-              "narrationCountMode": "fixed",
-              "narrationFixedCount": 1,
-              "narrationToken": "DOG",
-              "pairs": [
-                {
-                  "id": "pair-1",
-                  "left": "kind words",
-                  "right": "help someone feel safe"
-                },
-                {
-                  "id": "pair-2",
-                  "left": "help friend",
-                  "right": "make work easier"
-                },
-                {
-                  "id": "pair-3",
-                  "left": "share snack",
-                  "right": "meet a need"
-                }
-              ]
             }
           }
         ]
@@ -24739,238 +24077,7 @@ export const STARTER_CONTENT_SEED: SeedTopic[] = [
         }
       }
     ],
-    "puzzleSets": [
-      {
-        "title": "Grade 6 Respect in Action scenes",
-        "description": "Choose the strongest mature judgment and mentoring response in a short scenario.",
-        "puzzleType": "image-multichoice",
-        "difficulty": "MEDIUM",
-        "gradeLevel": "6",
-        "totalTimeLimit": 95,
-        "puzzles": [
-          {
-            "type": "image-multichoice",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "choices": [
-                {
-                  "id": "choice-1",
-                  "isCorrect": true,
-                  "text": "Use calm words and listen"
-                },
-                {
-                  "id": "choice-2",
-                  "isCorrect": false,
-                  "text": "Talk over them"
-                },
-                {
-                  "id": "choice-3",
-                  "isCorrect": false,
-                  "text": "Wait for someone else"
-                }
-              ],
-              "imageUrl": "🐶",
-              "label": "Values scene",
-              "narrationClipByKey": {
-                "choice:choice-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "choice:choice-2": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "visual": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
-              },
-              "narrationCountMode": "auto",
-              "narrationToken": "DOG",
-              "question": "Grade 6 younger learner: You disagree with a teammate. What is respectful?"
-            }
-          },
-          {
-            "type": "image-multichoice",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "choices": [
-                {
-                  "id": "choice-1",
-                  "isCorrect": true,
-                  "text": "Listen before answering"
-                },
-                {
-                  "id": "choice-2",
-                  "isCorrect": false,
-                  "text": "Interrupt quickly"
-                },
-                {
-                  "id": "choice-3",
-                  "isCorrect": false,
-                  "text": "Rush the choice"
-                }
-              ],
-              "imageUrl": "🐶",
-              "label": "Values scene",
-              "narrationClipByKey": {
-                "choice:choice-1": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "choice:choice-2": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "choice:choice-3": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "prompt": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4",
-                "visual": "/sounds-no-video/NARRATION/DOG/1 DOG.mp4"
-              },
-              "narrationCountMode": "auto",
-              "narrationToken": "DOG",
-              "question": "Grade 6 younger learner: A classmate is speaking. What should you do first?"
-            }
-          }
-        ]
-      },
-      {
-        "title": "Grade 6 Respect in Action links",
-        "description": "Reinforce mature judgment and mentoring with words or picture clues.",
-        "puzzleType": "word-to-picture-matching",
-        "difficulty": "MEDIUM",
-        "gradeLevel": "6",
-        "totalTimeLimit": 95,
-        "puzzles": [
-          {
-            "type": "word-to-picture-matching",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "instruction": "Match each values habit.",
-              "narrationClipByKey": {
-                "choice:w2p-1": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4",
-                "choice:w2p-2": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "choice:w2p-3": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "prompt": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4"
-              },
-              "narrationCountMode": "auto",
-              "narrationToken": "STAR",
-              "pairs": [
-                {
-                  "id": "w2p-1",
-                  "imageUrl": "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/72x72/2b50.png",
-                  "word": "wait turn"
-                },
-                {
-                  "id": "w2p-2",
-                  "imageUrl": "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/72x72/1f431.png",
-                  "word": "kind words"
-                },
-                {
-                  "id": "w2p-3",
-                  "imageUrl": "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/72x72/1f34e.png",
-                  "word": "put it back"
-                }
-              ]
-            }
-          },
-          {
-            "type": "word-to-picture-matching",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "instruction": "Match each leadership or responsibility clue.",
-              "narrationClipByKey": {
-                "choice:w2p-1": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4",
-                "choice:w2p-2": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4",
-                "choice:w2p-3": "/sounds-no-video/NARRATION/STAR/1 STAR.mp4",
-                "prompt": "/sounds-no-video/NARRATION/APPLE/1 APPLE.mp4"
-              },
-              "narrationCountMode": "auto",
-              "narrationToken": "APPLE",
-              "pairs": [
-                {
-                  "id": "w2p-1",
-                  "imageUrl": "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/72x72/1f34e.png",
-                  "word": "put it back"
-                },
-                {
-                  "id": "w2p-2",
-                  "imageUrl": "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/72x72/1f431.png",
-                  "word": "kind words"
-                },
-                {
-                  "id": "w2p-3",
-                  "imageUrl": "https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/72x72/2b50.png",
-                  "word": "wait turn"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "title": "Mentor Respect in Action Grade 6 reflection replay",
-        "description": "An extra Grade 6 values round for explanation and transfer.",
-        "puzzleType": "word-pair-matching",
-        "difficulty": "MEDIUM",
-        "gradeLevel": "6",
-        "totalTimeLimit": 100,
-        "puzzles": [
-          {
-            "type": "word-pair-matching",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "instruction": "Match each Grade 6 choice with its effect.",
-              "narrationClipByKey": {
-                "prompt": "/sounds-no-video/NARRATION/FISH/1 FISH.mp4"
-              },
-              "narrationCountMode": "fixed",
-              "narrationFixedCount": 1,
-              "narrationToken": "FISH",
-              "pairs": [
-                {
-                  "id": "pair-1",
-                  "left": "listen first",
-                  "right": "shows respect"
-                },
-                {
-                  "id": "pair-2",
-                  "left": "share fairly",
-                  "right": "keeps trust"
-                },
-                {
-                  "id": "pair-3",
-                  "left": "finish job",
-                  "right": "helps team"
-                }
-              ]
-            }
-          },
-          {
-            "type": "word-pair-matching",
-            "points": 100,
-            "timeLimit": 30,
-            "data": {
-              "instruction": "Match each Grade 6 habit with its reason.",
-              "narrationClipByKey": {
-                "prompt": "/sounds-no-video/NARRATION/CAT/1 CAT.mp4"
-              },
-              "narrationCountMode": "fixed",
-              "narrationFixedCount": 1,
-              "narrationToken": "CAT",
-              "pairs": [
-                {
-                  "id": "pair-1",
-                  "left": "calm words",
-                  "right": "keeps problem small"
-                },
-                {
-                  "id": "pair-2",
-                  "left": "ask for ideas",
-                  "right": "includes others"
-                },
-                {
-                  "id": "pair-3",
-                  "left": "tell truth",
-                  "right": "builds trust"
-                }
-              ]
-            }
-          }
-        ]
-      }
-    ]
+    "puzzleSets": []
   },
   {
     "pathName": "Grade 6 Values",
