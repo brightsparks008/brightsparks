@@ -1,0 +1,26 @@
+# Dependencies
+node_modules
+package-lock.json
+npm-shrinkwrap.json
+
+# Build output
+.next
+.expo
+.turbo
+dist
+build
+web-build
+*.tsbuildinfo
+
+# Local env
+.env
+.env.*
+!.env.example
+!.env*.example
+
+# OS / tooling
+.DS_Store
+Thumbs.db
+
+.vercel
+exports/

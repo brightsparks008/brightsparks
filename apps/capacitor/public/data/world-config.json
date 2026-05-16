@@ -1,0 +1,16 @@
+{
+  "screenScenes": {
+    "character-select": "/scenes/world-scene.webp",
+    "persona-select": "/scenes/scene 1.webp",
+    "level-map-little-explorers-math": "/scenes/scene 1.webp",
+    "level-map-little-explorers-values": "/scenes/scene 2.webp",
+    "level-map-super-learners-math": "/scenes/scene 3.webp",
+    "level-map-super-learners-values": "/scenes/scene 4.webp",
+    "puzzle-select": "/scenes/scene 3.webp",
+    "playing-little-explorers-math": "/scenes/scene 1.webp",
+    "playing-little-explorers-values": "/scenes/scene 2.webp",
+    "playing-super-learners-math": "/scenes/scene 3.webp",
+    "playing-super-learners-values": "/scenes/scene 4.webp",
+    "celebration": "/scenes/scene 1.webp"
+  }
+}

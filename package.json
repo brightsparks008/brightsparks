@@ -1,0 +1,38 @@
+{
+  "name": "brightsparks-turbo",
+  "private": true,
+  "packageManager": "pnpm@10.30.1",
+  "scripts": {
+    "build": "turbo build",
+    "clean": "turbo clean",
+    "dev": "turbo dev --parallel --filter=@repo/web --filter=@repo/convex --filter=@repo/capacitor",
+    "dev:web": "pnpm --filter @repo/web dev",
+    "dev:mobile": "turbo dev --parallel --filter=@repo/mobile",
+    "dev:capasitor": "pnpm dev:capacitor",
+    "dev:capacitor": "pnpm --filter @repo/capacitor dev",
+    "dev:convex": "pnpm --filter @repo/convex dev",
+    "dev:web:convex": "turbo dev --parallel --filter=@repo/web --filter=@repo/convex",
+    "dev:web:convex:capacitor": "turbo dev --parallel --filter=@repo/web --filter=@repo/convex --filter=@repo/capacitor",
+    "dev:mobile:convex": "turbo dev --parallel --filter=@repo/mobile --filter=@repo/convex",
+    "starter-seed:update": "node apps/convex/scripts/update-starter-seed-from-db.mjs",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "format": "prettier --check .",
+    "format:write": "prettier --write .",
+    "codegen": "turbo codegen",
+    "eas:build:local": "bash ./scripts/eas-local-build.sh",
+    "eas:build:android:preview:local": "bash ./scripts/eas-local-build.sh --profile preview --platform android",
+    "vercel:link": "pnpm dlx vercel link --yes --scope rickys-projects-01fba617 --project web",
+    "deploy:vercel": "pnpm run deploy:vercel:preview",
+    "deploy:vercel:preview": "pnpm dlx vercel deploy --yes --scope rickys-projects-01fba617",
+    "deploy:vercel:prod": "pnpm dlx vercel deploy --prod --yes --scope rickys-projects-01fba617",
+    "deploy:vercel:prod:logs": "pnpm dlx vercel deploy --prod --yes --logs --scope rickys-projects-01fba617"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.33",
+    "eslint": "^9.39.1",
+    "prettier": "^3.6.2",
+    "turbo": "^2.5.8",
+    "typescript": "^5.9.3"
+  }
+}

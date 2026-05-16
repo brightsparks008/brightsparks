@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "BrightSparks",
+    "slug": "mobile",
+    "scheme": "brightsparks",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon-prod.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-logo-prod.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rickyblazzesystems.brightsparks"
+    },
+    "android": {
+      "icon": "./assets/icon-prod.png",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon-prod.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.rickyblazzesystems.brightsparks"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "@sentry/react-native/expo",
+        {
+          "url": "https://sentry.io/",
+          "project": "react-native",
+          "organization": "smatica-ip"
+        }
+      ]
+    ],
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "829e6be3-c56b-4736-aba7-c0c4ae733066"
+      }
+    },
+    "owner": "rickyblazzesystems"
+  }
+}

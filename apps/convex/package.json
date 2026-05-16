@@ -1,0 +1,34 @@
+{
+  "name": "@repo/convex",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "exports": {
+    "./api": "./convex/_generated/api.js",
+    "./functions": {
+      "types": "./functions.d.ts",
+      "default": "./functions.js"
+    }
+  },
+  "scripts": {
+    "dev": "convex dev",
+    "build": "echo \"@repo/convex build: using committed convex/_generated files\"",
+    "deploy": "convex deploy",
+    "auth:setup": "node ./scripts/setup-auth-env.mjs",
+    "starter-seed:update": "node ./scripts/update-starter-seed-from-db.mjs",
+    "codegen": "convex codegen",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@convex-dev/auth": "^0.0.90",
+    "convex": "^1.36.1"
+  },
+  "devDependencies": {
+    "@repo/eslint-config": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "@types/node": "^20.19.33",
+    "eslint": "^9.39.1",
+    "typescript": "^5.9.3"
+  }
+}

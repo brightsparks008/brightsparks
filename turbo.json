@@ -1,0 +1,32 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "tasks": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": [".next/**", "dist/**", "build/**", "web-build/**"]
+    },
+    "@repo/convex#build": {
+      "outputs": ["convex/_generated/**"],
+      "env": ["CONVEX_DEPLOY_KEY", "CONVEX_DEPLOYMENT", "CLOUDINARY_URL"]
+    },
+    "@repo/web#build": {
+      "env": ["CONVEX_DEPLOY_KEY", "CLOUDINARY_URL"]
+    },
+    "dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "lint": {
+      "dependsOn": ["^lint"]
+    },
+    "typecheck": {
+      "dependsOn": ["^typecheck"]
+    },
+    "format": {
+      "cache": false
+    },
+    "codegen": {
+      "cache": false
+    }
+  }
+}

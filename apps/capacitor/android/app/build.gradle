@@ -1,0 +1,107 @@
+apply plugin: 'com.android.application'
+
+def envFileSecrets = [:]
+def envFile = new File(rootProject.projectDir.parentFile, ".env.android")
+if (envFile.exists()) {
+    envFile.eachLine { rawLine ->
+        def line = rawLine?.trim()
+        if (!line || line.startsWith("#")) {
+            return
+        }
+        def separator = line.indexOf("=")
+        if (separator <= 0) {
+            return
+        }
+        def key = line.substring(0, separator).trim()
+        def value = line.substring(separator + 1).trim()
+        if ((value.startsWith("\"") && value.endsWith("\"")) || (value.startsWith("'") && value.endsWith("'"))) {
+            value = value.substring(1, value.length() - 1)
+        }
+        envFileSecrets[key] = value
+    }
+}
+
+def getSecret = { String envKey, String gradlePropKey = envKey ->
+    return System.getenv(envKey) ?:
+        (project.hasProperty(gradlePropKey) ? project.property(gradlePropKey) : null) ?:
+        envFileSecrets[envKey]
+}
+
+def requestedReleaseTask = gradle.startParameter.taskNames.any { taskName ->
+    taskName?.toLowerCase()?.contains("release")
+}
+
+android {
+    namespace = "com.brightsparks.kids"
+    compileSdk = rootProject.ext.compileSdkVersion
+    defaultConfig {
+        applicationId "com.brightsparks.kids"
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        versionCode 1
+        versionName "1.0"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        aaptOptions {
+             // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
+             // Default: https://android.googlesource.com/platform/frameworks/base/+/282e181b58cf72b6ca770dc7ca5f91f135444502/tools/aapt/AaptAssets.cpp#61
+            ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
+        }
+    }
+    signingConfigs {
+        release {
+            def keystorePath = getSecret("ANDROID_KEYSTORE_PATH")
+            def keystorePassword = getSecret("ANDROID_KEYSTORE_PASSWORD")
+            def releaseKeyAlias = getSecret("ANDROID_KEY_ALIAS")
+            def releaseKeyPassword = getSecret("ANDROID_KEY_PASSWORD")
+            if (keystorePath && keystorePassword && releaseKeyAlias && releaseKeyPassword) {
+                storeFile file(keystorePath)
+                storePassword = keystorePassword
+                keyAlias = releaseKeyAlias
+                keyPassword = releaseKeyPassword
+            }
+        }
+    }
+    buildTypes {
+        release {
+            if (signingConfigs.release.storeFile != null) {
+                signingConfig signingConfigs.release
+            } else if (requestedReleaseTask) {
+                throw new GradleException("Missing Android signing config. Set ANDROID_KEYSTORE_PATH, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, and ANDROID_KEY_PASSWORD (for example in .env.android).")
+            }
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+repositories {
+    flatDir{
+        dirs '../capacitor-cordova-android-plugins/src/main/libs', 'libs'
+    }
+}
+
+dependencies {
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation "androidx.appcompat:appcompat:$androidxAppCompatVersion"
+    implementation "androidx.coordinatorlayout:coordinatorlayout:$androidxCoordinatorLayoutVersion"
+    implementation "androidx.core:core-splashscreen:$coreSplashScreenVersion"
+    implementation "com.google.errorprone:error_prone_annotations:2.28.0"
+    implementation "com.google.code.findbugs:jsr305:3.0.2"
+    implementation project(':capacitor-android')
+    testImplementation "junit:junit:$junitVersion"
+    androidTestImplementation "androidx.test.ext:junit:$androidxJunitVersion"
+    androidTestImplementation "androidx.test.espresso:espresso-core:$androidxEspressoCoreVersion"
+    implementation project(':capacitor-cordova-android-plugins')
+}
+
+apply from: 'capacitor.build.gradle'
+
+try {
+    def servicesJSON = file('google-services.json')
+    if (servicesJSON.text) {
+        apply plugin: 'com.google.gms.google-services'
+    }
+} catch(Exception e) {
+    logger.info("google-services.json not found, google-services plugin not applied. Push Notifications won't work")
+}

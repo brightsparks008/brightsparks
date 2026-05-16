@@ -1,0 +1,236 @@
+{
+  "objects": [
+    {
+      "emoji": "🍎",
+      "singular": "apple",
+      "plural": "apples"
+    },
+    {
+      "emoji": "🌟",
+      "singular": "star",
+      "plural": "stars"
+    },
+    {
+      "emoji": "🐟",
+      "singular": "fish",
+      "plural": "fish"
+    },
+    {
+      "emoji": "🦋",
+      "singular": "butterfly",
+      "plural": "butterflies"
+    },
+    {
+      "emoji": "🍌",
+      "singular": "banana",
+      "plural": "bananas"
+    },
+    {
+      "emoji": "🐱",
+      "singular": "cat",
+      "plural": "cats"
+    },
+    {
+      "emoji": "🌸",
+      "singular": "flower",
+      "plural": "flowers"
+    },
+    {
+      "emoji": "🚗",
+      "singular": "car",
+      "plural": "cars"
+    },
+    {
+      "emoji": "🍓",
+      "singular": "strawberry",
+      "plural": "strawberries"
+    },
+    {
+      "emoji": "🐶",
+      "singular": "puppy",
+      "plural": "puppies"
+    }
+  ],
+  "grades": [
+    {
+      "id": "prek",
+      "label": "Pre-K",
+      "icon": "🌱",
+      "color": "from-green-400 to-green-600",
+      "bgColor": "bg-green-500",
+      "description": "Count 1-3",
+      "maxNumber": 3,
+      "topics": ["counting"]
+    },
+    {
+      "id": "kindergarten",
+      "label": "Kindergarten",
+      "icon": "🌻",
+      "color": "from-yellow-400 to-orange-500",
+      "bgColor": "bg-yellow-500",
+      "description": "Count & Add",
+      "maxNumber": 5,
+      "topics": ["counting", "which-has-more", "tap-the-number"]
+    },
+    {
+      "id": "grade1",
+      "label": "Grade 1",
+      "icon": "🎨",
+      "color": "from-blue-400 to-purple-600",
+      "bgColor": "bg-blue-500",
+      "description": "All Topics",
+      "maxNumber": 10,
+      "topics": ["counting", "addition", "which-has-more", "tap-the-number", "finish-the-pattern"]
+    },
+    {
+      "id": "grade2",
+      "label": "Grade 2",
+      "icon": "🚀",
+      "color": "from-cyan-400 to-blue-600",
+      "bgColor": "bg-cyan-500",
+      "description": "Bigger Numbers",
+      "maxNumber": 14,
+      "topics": ["counting", "addition", "subtraction", "which-has-more", "tap-the-number", "finish-the-pattern"]
+    },
+    {
+      "id": "grade3",
+      "label": "Grade 3",
+      "icon": "⭐",
+      "color": "from-indigo-400 to-blue-700",
+      "bgColor": "bg-indigo-500",
+      "description": "Skill Builder",
+      "maxNumber": 18,
+      "topics": ["counting", "addition", "subtraction"]
+    },
+    {
+      "id": "grade4",
+      "label": "Grade 4",
+      "icon": "🎯",
+      "color": "from-fuchsia-400 to-violet-600",
+      "bgColor": "bg-fuchsia-500",
+      "description": "Challenge Mode",
+      "maxNumber": 24,
+      "topics": ["counting", "addition", "subtraction"]
+    },
+    {
+      "id": "grade5",
+      "label": "Grade 5",
+      "icon": "💎",
+      "color": "from-purple-400 to-pink-600",
+      "bgColor": "bg-purple-500",
+      "description": "Quick Thinker",
+      "maxNumber": 32,
+      "topics": ["counting", "addition", "subtraction"]
+    },
+    {
+      "id": "grade6",
+      "label": "Grade 6",
+      "icon": "👑",
+      "color": "from-rose-400 to-red-600",
+      "bgColor": "bg-rose-500",
+      "description": "Math Master",
+      "maxNumber": 40,
+      "topics": ["counting", "addition", "subtraction"]
+    }
+  ],
+  "personas": [
+    {
+      "id": "little-explorers",
+      "label": "Little Explorers",
+      "gradeRange": "Kindergarten to Grade 2",
+      "description": "Simple games, big buttons, guided learning",
+      "icon": "L",
+      "color": "from-emerald-400 to-green-600",
+      "gradeIds": ["kindergarten", "grade1", "grade2"]
+    },
+    {
+      "id": "super-learners",
+      "label": "Super Learners",
+      "gradeRange": "Grade 3 to Grade 6",
+      "description": "More topics, bigger challenges, independent play",
+      "icon": "S",
+      "color": "from-sky-400 to-indigo-600",
+      "gradeIds": ["grade3", "grade4", "grade5", "grade6"]
+    }
+  ],
+  "mascotMessages": {
+    "welcome": [
+      "Hi there! I'm Sparky!",
+      "Let's learn math together!",
+      "Ready to have fun?"
+    ],
+    "personaSelect": [
+      "Choose your learning path",
+      "Who will use BrightSparks?"
+    ],
+    "gradeCalibration": [
+      "Let's pick your grade",
+      "We'll tune this just for you"
+    ],
+    "topicSelect": [
+      "Pick a topic!",
+      "What should we learn?",
+      "Choose your adventure!"
+    ],
+    "encouragement": [
+      "You can do it!",
+      "Think carefully!",
+      "Take your time!",
+      "I believe in you!",
+      "Count with me!"
+    ],
+    "correct": [
+      "Amazing job!",
+      "You're so smart!",
+      "Fantastic!",
+      "Super star!",
+      "Brilliant!",
+      "Yay!"
+    ],
+    "incorrect": [
+      "Oops! Try again!",
+      "You'll get it next time!",
+      "Keep going!",
+      "Don't give up!",
+      "Almost!"
+    ],
+    "celebration": [
+      "WOW! Great work!",
+      "You're a math star!",
+      "Incredible job!"
+    ]
+  },
+  "scenes": [
+    {
+      "state": "level-map",
+      "imagePath": "/images/scenes/grade-select.jpg",
+      "fallbackGradient": "linear-gradient(180deg, #1dd3d3 0%, #14b8b8 100%)"
+    },
+    {
+      "state": "puzzle-select",
+      "imagePath": "/images/scenes/topic-select.jpg",
+      "fallbackGradient": "linear-gradient(180deg, #1dd3d3 0%, #14b8b8 100%)"
+    },
+    {
+      "state": "playing",
+      "imagePath": "/images/scenes/playing.jpg",
+      "fallbackGradient": "linear-gradient(180deg, #1dd3d3 0%, #14b8b8 100%)"
+    },
+    {
+      "state": "correct",
+      "imagePath": "/images/scenes/correct.jpg",
+      "fallbackGradient": "linear-gradient(180deg, #10b981 0%, #059669 100%)"
+    },
+    {
+      "state": "incorrect",
+      "imagePath": "/images/scenes/incorrect.jpg",
+      "fallbackGradient": "linear-gradient(180deg, #ef4444 0%, #dc2626 100%)"
+    },
+    {
+      "state": "celebration",
+      "imagePath": "/images/scenes/celebration.jpg",
+      "fallbackGradient": "linear-gradient(180deg, #fbbf24 0%, #f59e0b 100%)"
+    }
+  ]
+}
+

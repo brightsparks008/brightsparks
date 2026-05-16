@@ -1,0 +1,11 @@
+{
+  "extends": "@repo/typescript-config/convex.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "convex": ["./node_modules/convex"],
+      "convex/*": ["./node_modules/convex/*"]
+    }
+  },
+  "include": ["convex/**/*.ts"]
+}
