@@ -61,7 +61,7 @@ export default function Home() {
 
             <div className="mt-9 flex w-full flex-col items-stretch gap-3 sm:w-auto sm:flex-row sm:items-center">
               <a
-                href="https://brightsparks-web.vercel.app/"
+                href="https://play.brightsparks.fun"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto"
