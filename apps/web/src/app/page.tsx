@@ -485,6 +485,7 @@ export default function Home() {
                 { label: "Parents & Teachers", href: "/parents" },
                 { label: "Contact", href: "/contact" },
                 { label: "Privacy Policy", href: "/privacy" },
+                { label: "Delete Account", href: "/delete-account" },
                 { label: "Terms of Service", href: "/terms" },
               ].map((link, i) => (
                 <li key={i}>
@@ -512,6 +513,9 @@ export default function Home() {
             </Link>
             <Link href="/privacy" className="hover:text-orange-600 transition-colors">
               Privacy
+            </Link>
+            <Link href="/delete-account" className="hover:text-orange-600 transition-colors">
+              Delete Account
             </Link>
           </div>
         </div>
