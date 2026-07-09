@@ -32,10 +32,10 @@ def requestedReleaseTask = gradle.startParameter.taskNames.any { taskName ->
 }
 
 android {
-    namespace = "com.brightsparks.kids"
+    namespace = "com.brightsparks.android"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.brightsparks.kids"
+        applicationId "com.brightsparks.android"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

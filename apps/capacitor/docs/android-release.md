@@ -70,7 +70,7 @@ Artifacts:
 
 ## 5) Play Store submission checklist
 
-- Create app in Play Console with package `com.brightsparks.kids`
+- Create app in Play Console with package `com.brightsparks.android`
 - Enroll in Play App Signing
 - Upload `app-release.aab`
 - Complete Data Safety + Content Rating + Target Audience declarations

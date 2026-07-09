@@ -1,4 +1,4 @@
-package com.brightsparks.kids;
+package com.brightsparks.android;
 
 import android.os.Bundle;
 import androidx.activity.OnBackPressedCallback;
