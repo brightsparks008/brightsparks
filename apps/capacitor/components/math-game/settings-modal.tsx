@@ -4,7 +4,7 @@ import { useEffect, useState } from "react"
 import { useAuthActions } from "@convex-dev/auth/react"
 import { ConvexHttpClient } from "convex/browser"
 import { motion, AnimatePresence } from "framer-motion"
-import { Eye, EyeOff, LogIn, LogOut, Music2, RotateCcw, Shield, User, UserCog, UserPlus, Volume2, VolumeX } from "lucide-react"
+import { Eye, EyeOff, LogIn, LogOut, Music2, RotateCcw, Shield, User, UserCog, Volume2, VolumeX } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import {
   Dialog,
@@ -35,7 +35,6 @@ type SettingsModalProps = {
   showAccountControls?: boolean
 }
 
-type AuthMode = "signIn" | "signUp"
 type AccountSummary = {
   userId: string
   name: string | null
@@ -127,7 +126,6 @@ export function SettingsModal({
 }: SettingsModalProps) {
   const isDevelopmentBuild = process.env.NODE_ENV !== "production"
   const [uncontrolledOpen, setUncontrolledOpen] = useState(false)
-  const [authMode, setAuthMode] = useState<AuthMode>("signIn")
   const [email, setEmail] = useState("")
   const [password, setPassword] = useState("")
   const [showPassword, setShowPassword] = useState(false)
@@ -215,15 +213,11 @@ export function SettingsModal({
 
     try {
       await signIn("password", {
-        flow: authMode,
+        flow: "signIn",
         email: normalizedEmail,
         password,
       })
-      setAuthMessage(
-        authMode === "signUp"
-          ? "Account created. Syncing your progress now."
-          : "Signed in. Syncing your progress now.",
-      )
+      setAuthMessage("Signed in. Syncing your progress now.")
       setPassword("")
     } catch (error) {
       setAuthError(error instanceof Error ? error.message : "Could not complete authentication.")
@@ -338,8 +332,8 @@ export function SettingsModal({
           <SectionCard accent="sky">
             <SectionHeader
               icon={<Shield className="h-4 w-4" />}
-              title="Progress sync"
-              subtitle={isSignedIn ? "This device is linked." : "Use same account on another device."}
+              title="Parent account sync"
+              subtitle={isSignedIn ? "This device is linked." : "Parent sign-in for multi-device progress."}
               accent="sky"
               badge={
                 isSignedIn ? (
@@ -348,7 +342,7 @@ export function SettingsModal({
                   </span>
                 ) : (
                   <span className="rounded-md bg-slate-700/80 px-2 py-1 text-[11px] font-bold text-slate-300">
-                    Guest mode
+                    Parent area
                   </span>
                 )
               }
@@ -380,31 +374,11 @@ export function SettingsModal({
 
             {!isSignedIn ? (
               <div className="space-y-3">
-                <div className="grid grid-cols-2 gap-2 rounded-xl bg-slate-950/60 p-1.5">
-                  <button
-                    onClick={() => setAuthMode("signIn")}
-                    className={cn(
-                      "rounded-lg py-2 text-sm font-bold transition",
-                      authMode === "signIn" ? "bg-slate-100 text-slate-900" : "text-slate-300 hover:bg-slate-800",
-                    )}
-                  >
-                    <span className="inline-flex items-center gap-1.5">
-                      <LogIn className="h-3.5 w-3.5" />
-                      Sign In
-                    </span>
-                  </button>
-                  <button
-                    onClick={() => setAuthMode("signUp")}
-                    className={cn(
-                      "rounded-lg py-2 text-sm font-bold transition",
-                      authMode === "signUp" ? "bg-slate-100 text-slate-900" : "text-slate-300 hover:bg-slate-800",
-                    )}
-                  >
-                    <span className="inline-flex items-center gap-1.5">
-                      <UserPlus className="h-3.5 w-3.5" />
-                      Sign Up
-                    </span>
-                  </button>
+                <div className="rounded-xl border border-sky-300/20 bg-sky-500/10 p-3">
+                  <p className="text-xs font-semibold leading-relaxed text-sky-100">
+                    Parent or guardian sign-in only. BrightSparks does not create child accounts
+                    inside the app. Children can keep playing in guest mode unless a parent signs in.
+                  </p>
                 </div>
 
                 <Input
@@ -437,8 +411,15 @@ export function SettingsModal({
                   disabled={pendingAuth || authSession.isAuthLoading}
                   className="w-full bg-amber-500 font-bold text-slate-900 shadow-[0_4px_12px_rgba(245,158,11,0.3)] hover:bg-amber-400"
                 >
-                  {pendingAuth ? "Please wait..." : authMode === "signUp" ? "Create Account" : "Sign In"}
+                  <span className="inline-flex items-center gap-2">
+                    <LogIn className="h-4 w-4" />
+                    {pendingAuth ? "Please wait..." : "Sign In"}
+                  </span>
                 </Button>
+                <p className="text-[11px] font-semibold leading-relaxed text-slate-500">
+                  To request a parent-managed account, contact hello@brightsparks.com outside the
+                  child gameplay experience.
+                </p>
               </div>
             ) : (
               <Button
@@ -509,7 +490,7 @@ export function SettingsModal({
             <SectionHeader
               icon={<User className="h-4 w-4" />}
               title="Learner Profile"
-              subtitle="Update the character and name shown in learner mode."
+              subtitle="Use a nickname only; avoid full names."
               accent="violet"
             />
 
@@ -541,12 +522,13 @@ export function SettingsModal({
             <Input
               value={profileDisplayNameInput}
               onChange={(event) => setProfileDisplayNameInput(event.target.value)}
-              placeholder="Name (optional)"
+              placeholder="Nickname (optional)"
               type="text"
               className="mt-3 border-slate-600/70 bg-slate-800/80 text-white placeholder:text-slate-500"
             />
             <p className="mt-2 text-[11px] font-semibold text-slate-500">
-              If left empty, learner name defaults to "learner".
+              Do not enter a child&apos;s full name, email, phone number, school, or address. If
+              left empty, learner name defaults to "learner".
             </p>
             <Button
               onClick={handleSaveProfile}

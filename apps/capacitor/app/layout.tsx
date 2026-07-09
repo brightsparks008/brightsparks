@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from 'next'
-import { Analytics } from '@vercel/analytics/next'
 import { Nunito } from 'next/font/google'
 import { AppProviders } from '@/components/app-providers'
 import './globals.css'
@@ -54,7 +53,6 @@ export default function RootLayout({
     <html lang="en">
       <body suppressHydrationWarning className={`${nunito.className} font-sans antialiased`}>
         <AppProviders>{children}</AppProviders>
-        <Analytics />
       </body>
     </html>
   )

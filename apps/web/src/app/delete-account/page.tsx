@@ -49,9 +49,9 @@ export default function DeleteAccountPage() {
                 hello@brightsparks.com
               </a>{" "}
               with the subject line <span className="font-medium">Delete my BrightSparks account</span>.
-              Include the email address used for your account and, if the account belongs to a
-              child, your relationship to the child. We may ask for limited information to confirm
-              that you are authorized to make the request.
+              Include the parent-managed email address used for the account and your relationship
+              to the child. We may ask for limited information to confirm that you are authorized to
+              make the request.
             </p>
           </div>
 
@@ -59,9 +59,10 @@ export default function DeleteAccountPage() {
             <section className="rounded-lg border border-slate-200 bg-white p-6">
               <h2 className="mb-3 text-xl font-semibold text-slate-950">Data we delete</h2>
               <ul className="space-y-3 text-slate-600">
-                <li>Account identity details, such as display name and email address.</li>
-                <li>Student profile details, such as grade level and avatar choices.</li>
-                <li>Learning progress, lesson attempts, puzzle attempts, rewards, and streak data.</li>
+                <li>Account identity details, such as parent-managed email address.</li>
+                <li>Learner profile details, such as nickname, character choice, and grade level.</li>
+                <li>Guest device IDs connected to learner progress.</li>
+                <li>Learning progress, lesson attempts, puzzle attempts, rewards, points, and streak data.</li>
                 <li>App preferences connected to the account.</li>
               </ul>
             </section>
@@ -71,7 +72,7 @@ export default function DeleteAccountPage() {
               <ul className="space-y-3 text-slate-600">
                 <li>Security, fraud-prevention, or system logs for up to 30 days.</li>
                 <li>Records we must keep to meet legal, tax, safety, or dispute-resolution duties.</li>
-                <li>Aggregated or de-identified analytics that no longer identify your account.</li>
+                <li>Aggregated or de-identified operational data that no longer identifies your account.</li>
               </ul>
             </section>
           </div>
